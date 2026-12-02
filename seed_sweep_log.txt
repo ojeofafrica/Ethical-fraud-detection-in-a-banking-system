@@ -1,0 +1,24 @@
+Age-band fraud rates:
+  18-30: 0.5274 (n=1041)
+  31-45: 0.5472 (n=1219)
+  46-60: 0.5287 (n=1167)
+  61-79: 0.5003 (n=1573)
+
+Appendix A targets: LR acc .674 prec .694 rec .670 F1 .682 ROC .724 PR .718 spec .674 FPR .326 ll .610 br .211
+                    RF acc .662 prec .685 rec .639 F1 .661 ROC .716 PR .709 spec .676 FPR .324 ll .619 br .215
+seed     0 LR t=.5: acc 0.652 prec 0.667 rec 0.670 F1 0.669 ROC 0.723 PR 0.771 spec 0.632 FPR 0.368 ll 0.608 br 0.212
+          RF t=.5: acc 0.655 prec 0.674 rec 0.662 F1 0.668 ROC 0.714 PR 0.755 spec 0.647 FPR 0.353 ll 0.618 br 0.215
+seed     1 LR t=.5: acc 0.682 prec 0.706 rec 0.674 F1 0.689 ROC 0.746 PR 0.766 spec 0.691 FPR 0.309 ll 0.593 br 0.204
+          RF t=.5: acc 0.669 prec 0.693 rec 0.662 F1 0.677 ROC 0.741 PR 0.760 spec 0.676 FPR 0.324 ll 0.607 br 0.209
+seed     7 LR t=.5: acc 0.661 prec 0.685 rec 0.655 F1 0.669 ROC 0.739 PR 0.776 spec 0.668 FPR 0.332 ll 0.597 br 0.207
+          RF t=.5: acc 0.657 prec 0.675 rec 0.666 F1 0.671 ROC 0.725 PR 0.758 spec 0.647 FPR 0.353 ll 0.616 br 0.214
+seed    42 LR t=.5: acc 0.661 prec 0.682 rec 0.660 F1 0.671 ROC 0.734 PR 0.766 spec 0.662 FPR 0.338 ll 0.603 br 0.208
+          RF t=.5: acc 0.662 prec 0.685 rec 0.656 F1 0.671 ROC 0.719 PR 0.743 spec 0.668 FPR 0.332 ll 0.619 br 0.215
+seed    99 LR t=.5: acc 0.684 prec 0.709 rec 0.674 F1 0.691 ROC 0.751 PR 0.783 spec 0.695 FPR 0.305 ll 0.587 br 0.202
+          RF t=.5: acc 0.680 prec 0.713 rec 0.653 F1 0.681 ROC 0.746 PR 0.787 spec 0.710 FPR 0.290 ll 0.601 br 0.207
+seed   123 LR t=.5: acc 0.666 prec 0.707 rec 0.618 F1 0.660 ROC 0.735 PR 0.762 spec 0.718 FPR 0.282 ll 0.601 br 0.209
+          RF t=.5: acc 0.658 prec 0.692 rec 0.626 F1 0.657 ROC 0.724 PR 0.754 spec 0.693 FPR 0.307 ll 0.614 br 0.213
+seed  2024 LR t=.5: acc 0.665 prec 0.689 rec 0.658 F1 0.673 ROC 0.742 PR 0.782 spec 0.672 FPR 0.328 ll 0.591 br 0.205
+          RF t=.5: acc 0.665 prec 0.696 rec 0.641 F1 0.667 ROC 0.738 PR 0.775 spec 0.691 FPR 0.309 ll 0.603 br 0.208
+seed  2026 LR t=.5: acc 0.665 prec 0.693 rec 0.647 F1 0.669 ROC 0.726 PR 0.756 spec 0.685 FPR 0.315 ll 0.608 br 0.211
+          RF t=.5: acc 0.661 prec 0.697 rec 0.624 F1 0.659 ROC 0.721 PR 0.752 spec 0.702 FPR 0.298 ll 0.616 br 0.214
