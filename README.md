@@ -116,15 +116,15 @@ Appendix B's country-risk rows) do not match any evaluation of this
 pipeline and should be disregarded — see
 [`correction-note.md`](correction-note.md) for the full reconciliation,
 including the age–tenure count (472 records, not seven, as the report
-states) and the truncated-cell count (12, not nine). The corrected,
-re-executed notebook is `Ethical_fraud_detection_CORRECTED.ipynb`.
+states) and the truncated-cell count (12, not nine). The notebook in this
+repo is the corrected, re-executed version, which replaced the original
+file under the same name on 2 Dec 2026.
 
 ## Repository structure
 
 ```text
 Ethical-fraud-detection-in-a-banking-system/
-├── Ethical_fraud_detection.ipynb            # original notebook (as submitted)
-├── Ethical_fraud_detection_CORRECTED.ipynb  # re-executed 2 Dec 2026, outputs reconciled
+├── Ethical_fraud_detection.ipynb            # corrected, re-executed 2 Dec 2026, outputs reconciled
 ├── README.md                                # this file
 ├── correction-note.md                       # what was wrong and how it was verified
 ├── case_data.csv                            # transaction records (5,000 rows)

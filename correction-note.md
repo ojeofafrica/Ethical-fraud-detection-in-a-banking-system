@@ -2,8 +2,9 @@
 
 **Date:** 2 December 2026
 **Repository:** `ojeofafrica/Ethical-fraud-detection-in-a-banking-system`
-**Notebook:** `Ethical_fraud_detection.ipynb` (corrected copy:
-`Ethical_fraud_detection_CORRECTED.ipynb`)
+**Notebook:** `Ethical_fraud_detection.ipynb` (corrected and re-executed
+2 Dec 2026; it replaced the original file under the same name, so the
+repo holds a single notebook)
 **Report:** "Proposed Ethical Fraud Detection Solution for Our Bank",
 MSc Programming and Data Modelling, submitted 16 August 2026
 
@@ -207,9 +208,11 @@ for exact reproducibility.
 
 ## Files
 
-- `Ethical_fraud_detection_CORRECTED.ipynb` — corrected, re-executed
-  notebook (only the upload cell changed; correction note cell added at
-  the top).
+- `Ethical_fraud_detection.ipynb` — corrected, re-executed notebook
+  (only the upload cell changed; correction note cell added at the top).
+  It replaced the original file under the same name on 2 Dec 2026; the
+  separate `_CORRECTED` copy was removed so the repo holds a single
+  notebook.
 - `verify_reconciliation.py` / `verification_log.txt` — independent
   re-implementation and its full output.
 - `seed_sweep.py` / `seed_sweep_log.txt` — split-seed sweep.
@@ -229,3 +232,6 @@ for exact reproducibility.
   reproducible from a clone.
 - **Report PDF untouched.** The submitted report is not changed by this
   correction; fixing the report text itself needs the report's source file.
+- **Single notebook.** On 2 Dec 2026 the corrected notebook replaced the
+  original file under the same name, and the separate `_CORRECTED` copy
+  was removed, so the repo holds one notebook file.
